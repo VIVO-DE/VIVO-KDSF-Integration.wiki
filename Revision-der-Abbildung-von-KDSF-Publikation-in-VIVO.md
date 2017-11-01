@@ -1,4 +1,4 @@
-# Klassen 
+## Klassen 
 | **KDSF-Klassen** | **Art der Entsprechung** | **VIVO-Klassen** | **Übernahme ins VIVO-Datenmodell** | **Anmerkung zur Lösung** |
 | --- | --- | --- | --- | --- |
 | Publikation [Pu4a](http://www.kerndatensatz-forschung.de/version1/technisches_datenmodell/definitionen/table-report.html#Pu4a) | äquivalent | bibo:Document | nein | - |
