@@ -1,4 +1,5 @@
-## Klassen 
+## Klassen
+In VIVO sind bereits einige Publikationstypen enthalten, die auf KDSF-Publikations- und Dokumenttypen zutreffen und nachgenutzt werden können. In der folgenden Tabelle sind Mappings von KDSF-Kategorien des Elements Publikation auf die VIVO-Klassen festgehalten. 
 | **KDSF-Klassen** | **Art der Entsprechung** | **VIVO-Klassen** | **Übernahme ins KDSF-VIVO-Alignment** | **Anmerkung zur Lösung** |
 | --- | --- | --- | --- | --- |
 | Publikation [Pu4a](http://www.kerndatensatz-forschung.de/version1/technisches_datenmodell/definitionen/table-report.html#Pu4a) | äquivalent | bibo:Document | nein | - |
