@@ -12,7 +12,7 @@
 
 # Notizen & To Do
 
-1. KDSF-Revision
+**1. KDSF-Revision**
 Optionen:
 - VIVO-Klassen nutzen, wo vollständige Äquivalenz vorhanden, entsprechende KDSF-Klassen aus Ontologie "Extension" (VIVO-DE) entfernen; ansonsten bereits angelegte KDSF-Klassen belassen bzw. neue anlegen
 - (Boolesche Property kdsf:subclassOfKdsf -- Nachteil: Hinge an Individuen, nicht an Klassen)
@@ -25,10 +25,10 @@ Damit ist dies keine Aufwandsersparnis, da ohnehin ein Mapping angelegt und gepf
 
 Beschluss: Dokumentation des Plans, Feedback von Ontology Task Force, Rückmeldung an KDSF-Call und dann ggf. Umsetzung
 
-2. Verschoben.
+**2. Verschoben.**
 
-3. Verschoben.
+**3. Verschoben.**
 
-4. Sonstiges / Berichtsrunde
+**4. Sonstiges / Berichtsrunde**
 - TIB hat KDSF-Projekt wieder aufgenommen
 - Osnabrück hat ORCID-Integration mit Sandbox realisiert
