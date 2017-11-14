@@ -23,7 +23,7 @@ Beispiel: vivo:Book rdsf:subClassOf kdsf:kdsfKategorie und kdsf:Habilitation rds
 Allerdings: Beim Export muss das Mapping auf die KDSF-Nomenklatur (Label) weiterhin hergestellt werden.
 Damit ist dies keine Aufwandsersparnis, da ohnehin ein Mapping angelegt und gepflegt werden muss.
 
-Beschluss: Dokumentation, Feedback von Ontology Task Force, Rückmeldung an KDSF-Call und Umsetzung
+Beschluss: Dokumentation des Plans, Feedback von Ontology Task Force, Rückmeldung an KDSF-Call und dann ggf. Umsetzung
 
 2. Berichtsrunde
 - TIB hat KDSF-Projekt wieder aufgenommen
