@@ -20,7 +20,7 @@ Optionen:
 - Generische Klasse kdsf:kdsfKategorie und Verwendung von Mehrfachvererbung für diejenigen Klassen in der Extension, die für KDSF relevant sind (das betrifft also VIVO-Klassen, die zu KDSF-Kategorien vollständig äquivalent sind, und KDSF-Klassen, die separat angelegt werden, wenn in VIVO keine passende Klasse vorhanden ist)
 Beispiel: vivo:Book rdsf:subClassOf kdsf:kdsfKategorie und kdsf:Habilitation rdsf:subClassOf kdsf:kdsfKategorie.
 (Mögliche Bedenken gegen Polyhierarchie, höchstwahrscheinlich in VIVO nicht praxisrelevant: Beim Anlegen neuer Eigenschaften an den Mutterknoten werden die Auswirkungen auf Kindknoten unübersichtlicher -- prüfen.
-[Anmerkung Anna: Es geht, empfohlen wird aber eine "Normalisierung", siehe z.B. hier: http://ontogenesis.knowledgeblog.org/49 und hier (Section 4.1): http://www.sciencedirect.com/science/article/pii/S1071581914001013])
+[Anmerkung Anna: Es geht, empfohlen wird aber eine "Normalisierung", siehe z.B. [hier](http://ontogenesis.knowledgeblog.org/49) und [hier](http://www.sciencedirect.com/science/article/pii/S1071581914001013) (Section 4.1)])
 
 Allerdings: Beim Export muss das Mapping auf die KDSF-Nomenklatur (Label) weiterhin hergestellt werden.
 Damit ist dies keine Aufwandsersparnis, da ohnehin ein Mapping angelegt und gepflegt werden muss.
