@@ -25,6 +25,10 @@ Damit ist dies keine Aufwandsersparnis, da ohnehin ein Mapping angelegt und gepf
 
 Beschluss: Dokumentation des Plans, Feedback von Ontology Task Force, Rückmeldung an KDSF-Call und dann ggf. Umsetzung
 
-2. Berichtsrunde
+2. Verschoben.
+
+3. Verschoben.
+
+4. Sonstiges / Berichtsrunde
 - TIB hat KDSF-Projekt wieder aufgenommen
 - Osnabrück hat ORCID-Integration mit Sandbox realisiert
