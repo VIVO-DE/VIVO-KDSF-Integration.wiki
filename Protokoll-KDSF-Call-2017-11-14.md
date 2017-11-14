@@ -14,9 +14,15 @@
 
 1. KDSF-Revision
 Optionen:
-- VIVO-Klassen nutzen, wo vollständige Äquivalenz vorhanden
-- Property kdsf:subclassOfKdsf
-- Klasse kdsf:kdsfKategorie
+- VIVO-Klassen nutzen, wo vollständige Äquivalenz vorhanden, entsprechende KDSF-Klassen aus Ontologie "Extension" (VIVO-DE) entfernen; ansonsten bereits angelegte KDSF-Klassen belassen bzw. neue anlegen
+- (Boolesche Property kdsf:subclassOfKdsf -- Nachteil: Hinge an Individuen, nicht an Klassen)
+- Generische Klasse kdsf:kdsfKategorie und Verwendung von Mehrfachvererbung für diejenigen Klassen in der Extension, die für KDSF relevant sind (das betrifft also VIVO-Klassen, die zu KDSF-Kategorien vollständig äquivalent sind, und KDSF-Klassen, die separat angelegt werden, wenn in VIVO keine passende Klasse vorhanden ist)
+Beispiel: vivo:Book rdsf:subClassOf kdsf:kdsfKategorie und kdsf:Habilitation rdsf:subClassOf kdsf:kdsfKategorie.
+(Mögliche Bedenken gegen Polyhierarchie, höchstwahrscheinlich in VIVO nicht praxisrelevant: Beim Anlegen neuer Eigenschaften an den Mutterknoten werden die Auswirkungen auf Kindknoten unübersichtlicher -- prüfen.)
+
+Allerdings: Beim Export muss das Mapping auf die KDSF-Nomenklatur (Label) weiterhin hergestellt werden.
+Damit ist dies keine Aufwandsersparnis, da ohnehin ein Mapping angelegt und gepflegt werden muss.
+
 Beschluss: Dokumentation, Feedback von Ontology Task Force, Rückmeldung an KDSF-Call und Umsetzung
 
 2. Berichtsrunde
