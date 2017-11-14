@@ -3,6 +3,7 @@
 - Christian Hauschke
 - Anna Kasprzik
 - Sieglinde Wilkes
+- Stefan Wolff
 
 # Agenda
 1. Nutzung der VIVO-Klassen zur Abbildung von KDSF-Kategorien vs. Übernahme der äquivalenten KDSF-Klassen in das VIVO-Datenmodell
